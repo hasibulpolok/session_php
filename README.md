@@ -16,23 +16,7 @@
 
 ---
 
-<!-- 🔰 Banner -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4DB,100:0083B0&height=200&section=header&text=PHP%20Session%20Mastery%20(Bangla)&fontSize=35&fontColor=ffffff"/>
-</p>
-
----
-
-# 📜 PHP Session Master Guide (Bangla)
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-Session-blue?style=for-the-badge&logo=php">
-  <img src="https://img.shields.io/badge/Complete-Guide-success?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Language-Bangla-red?style=for-the-badge">
-</p>
-
----
 
 ## 📌 About
 
